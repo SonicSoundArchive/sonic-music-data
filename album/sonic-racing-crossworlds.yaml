@@ -1149,6 +1149,8 @@ Artists:
   - Tee Lopes
 ---
 Track: Fist Bump
+Suffix Directory: true
+Always Reference By Directory: true
 Artists:
   - Douglas Robb
   - Tomoya Ohtani
@@ -1159,6 +1161,8 @@ Artists:
   - Tomoya Ohtani
 ---
 Track: Luminous Forest
+Suffix Directory: true
+Always Reference By Directory: true
 Artists:
   - Tomoya Ohtani
 ---
@@ -1167,6 +1171,8 @@ Artists:
   - Tomoya Ohtani
 ---
 Track: Sunset Heights
+Suffix Directory: true
+Always Reference By Directory: true
 Artists:
   - Tomoya Ohtani
 ---
@@ -1175,6 +1181,8 @@ Artists:
   - Tomoya Ohtani
 ---
 Track: Infinite
+Suffix Directory: true
+Always Reference By Directory: true
 Artists:
   - Andy Bane
   - Tyler Smyth
