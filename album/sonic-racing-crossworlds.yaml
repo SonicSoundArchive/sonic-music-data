@@ -7,15 +7,117 @@ Groups:
 URLs:
 - https://hsmusic.wiki/
 Cover Art File Extension: png
-Directory Suffix: srcw-jukebox
+Directory Suffix: srcw
 Wallpaper Artists:
 - Demo Artist
+# Artists:
+# - James Bourne
+# - Chez
+# - Yuki Kanesaka
+# - Takahiro Kai
+# - Masashi Tsubakimoto
+# - Yoshiya Ikeda
+# - Jun Senoue
+# - Keisuke Shimada
+# - Junya Yamamoto
+# - Kenji Nakai
+# - Masahiro Fukuhara
+# - Junichiro Fujinami
+---
+Section: Base Game
 ---
 Track: Sonic Racing - Cross the Worlds - (Opening ver.)
-Artists: 
-- James Bourne
-- Chez
-- Takahiro Kai
+# Artists: 
+# - James Bourne
+# - Chez
+# - Takahiro Kai
+Contributors:
+- James Bourne (Vocals, Lyrics, Rap Lyrics & Background Vocals)
+- Chez (Rap Vocals)
+- Yuki Kanesaka (Vocals, Lyrics,  Rap Lyrics & Recording)
+- Takahiro Kai (Composed, Arranged & Programming)
+- Masashi Tsubakimoto (Co-Arranged & Guitars)
+- Yoshiya Ikeda (Co-Arranged, Keyboards & Programming)
+- Jun Senoue (Sound Produced & Background Vocals)
+- Keisuke Shimada (Bass)
+- Junya Yamamoto (Drums)
+- Kenji Nakai (Recording)
+- Masahiro Fukuhara (Recording)
+- Junichiro Fujinami (Mixing)
+Commentary: |-
+    <i>Tomoya Ohtani:</i>
+    The prototype of "Fist Bump" was the fruit of trying numerous different demos on a sequencer, none of which I let anybody else listen to. Musically, I wanted the main theme to capture the essence of high speed confusion, different things happening one after another, which resulted in a main theme with a complex construction and many transitions. I was looking for the best combination of Japanese and Western music.
+# <i>Credits:</i>
+
+# Vocals & Lyrics by [[artist:james-bourne]] (Busted)<br>
+# Rap Vocals by [[artist:chez]]<br>
+
+# Rap Lyrics by [[artist:chez]] & [[artist:yuki-kanesaka]]<br>
+# Composed & Arranged by [[artist:takahiro-kai]]<br>
+# Co-Arranged by [[artist:masashi-tsubakimoto]] & [[artist:yoshiya-ikeda]]
+
+# Sound Produced by [[artist:jun-senoue]]
+
+# Vocals: [[artist:james-bourne]]<br>
+# Background Vocals: [[artist:james-bourne]], [[artist:jun-senoue]]<br>
+# Rap: [[artist:chez]]<br>
+# Guitars: [[artist:masashi-tsubakimoto]]<br>
+# Keyboards: [[artist:yoshiya-ikeda]]<br>
+# Bass: [[artist:keisuke-shimada]]<br>
+# Drums: [[artist:junya-yamamoto]]<br>
+# Programming: [[artist:yoshiya-ikeda]], [[artist:takahiro-kai]]
+
+# Recorded by [[artist:kenji-nakai]], [[artist:yuki-kanesaka]], [[artist:masahiro-fukuhara]]<br>
+# Mixed by [[artist:junichiro-fujinami]]
+Lyrics: |-
+    Travelling so fast
+    Is this the future or the past
+    No stopping anyone
+    (Watch me grab the golden rings now)
+    No stopping anyone
+    (Zoomin' past 'em I got wings wow)
+
+    Grab those golden rings
+    Those things will make your engine sing
+    Better than everyone
+    (Watch me rise above the crowd now)
+    Better than everyone
+    (This new gadget got 'em going wow)
+
+    Here we go
+    Time to blow
+    Here we go
+    Fast like woah
+    Here we go
+    Out of control
+
+    (Driving I gotta put in the work)
+    (I got my power up, going beserk)
+    (Racing, no pacing, I know my worth)
+    (I'm number one, that's for sure)
+
+    Set your goals
+    (Living out my destiny)
+    Steal their souls
+    (Cross the world, going crazy hey!!)
+
+    It's Sonic Racing
+    All around the world
+    Faster than ever
+    That make the tires burn
+
+    Gold rings are treasure
+    It's chaos every turn
+    We're trail blazing
+    Sonic Racing
+
+    (Time to go, now we're startin' up the show)
+    (Open the gate, Imma be great, only see the gold roads)
+    (Hopping through dimensions, looking like the freshest)
+    (Can't tell me no, Got 'em like whoa, cross the world go)
+
+    It's Sonic Racing
+    (Cross the world go)
 ---
 Track: Title Theme
 Artists:
@@ -76,14 +178,24 @@ Artists:
 Track: "Metal Harbor: Intro"
 Artists:
   - Tae Fujimoto
+Referenced Tracks:
+- That's The Way I Like It ...for Metal Harbor
 ---
 Track: Metal Harbor
 Artists:
   - Tae Fujimoto
+Referenced Tracks:
+- That's The Way I Like It ...for Metal Harbor
+Commentary: |-
+    <i>Credits:</i>
+
+    Original Music taken from [[album:sonic-adventure-2]] (2001) - "[[track:thats-the-way-i-like-it-for-metal-harbor|That's The Way I Like It]]"
 ---
 Track: "Metal Harbor: Final Lap"
 Artists:
   - Tae Fujimoto
+Referenced Tracks:
+- Can't Stop So What ...for Metal Harbor
 ---
 Track: "Sand Road: Intro"
 Artists:
@@ -734,6 +846,8 @@ Artists:
 Track: Sonic Racing - Cross the Worlds - (Early Instrumental)
 Artists:
 ---
+Section: Jukebox
+---
 Track: Sonic Boom
 Artists:
   - Pastiche
@@ -1264,6 +1378,8 @@ Track: "Boss Battle: Mephiles Pt-II: Final Lap"
 Artists:
   - Audissi Studios
 ---
+Section: Werehog
+---
 Track: The World Adventure
 Artists:
   - Tokyo Philharmonic Orchestra
@@ -1284,6 +1400,8 @@ Track: "Werehog Battle Theme: Final Lap"
 Artists:
   - Kenichi Tokoi
 ---
+Section: Sonic Prime
+---
 Track: "Sonic Prime: Character Select"
 Artists:
   - Takahiro Kai
@@ -1300,6 +1418,8 @@ Artists:
 ---
 Track: "Victory Theme: Rusty Rose"
 Artists:
+---
+Section: Hatsune Miku
 ---
 Track: "Hatsune Miku: Character Select"
 Artists:
@@ -1352,6 +1472,8 @@ Track: TREASURE GARDEN [for Final Lap]
 Artists:
   - Ponchi♪
 ---
+Section: Joker
+---
 Track: "Joker: Character Select"
 Artists:
 ---
@@ -1386,6 +1508,8 @@ Artists:
   - Shoji Meguro (Composer)
   - Lyn (Vocal)
 ---
+Section: Ichiban
+---
 Track: Asphodelos
 Artists:
   - Hidenori Shoji
@@ -1400,6 +1524,8 @@ Artists:
 Track: Asphodelos [for Final Lap]
 Artists:
   - Hidenori Shoji
+---
+Section: Minecraft
 ---
 Track: "Minecraft: Character Select"
 Artists:
@@ -1472,6 +1598,8 @@ Artists:
 Track: Broken Heart of Ender
 Artists:
   - Peter Hont
+---
+Section: SpongeBob SquarePants
 ---
 Track: "SpongeBob SquarePants: Character Select"
 Artists:
