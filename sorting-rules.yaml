@@ -1,0 +1,20 @@
+# Miscellaneous files
+
+Message: Sort artists alphabetically
+Sort Documents:
+- artists/
+- artists.yaml
+By Properties: [name, directory]
+
+# Additional Tracks
+
+# ---
+# Message: Sort More Homestuck Fandom alpahbetically
+# Sort Documents: album/more-homestuck-fandom.yaml
+# By Properties: [name, directory]
+# Select Documents Under: Section
+# ---
+# Message: Sort References Beyond Homestuck alphabetically
+# Sort Documents: album/references-beyond-homestuck.yaml
+# By Properties: [name, directory]
+# Select Documents Under: Section
